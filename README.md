@@ -39,8 +39,10 @@ A web-based healthcare dashboard project focused on patient-facing features and 
 - Build end-to-end data analysis projects.
 - Understand machine learning concepts and evaluation metrics.
 
-## Connect
-- GitHub: [@amanjeetkumarjha](https://github.com/amanjeetkumarjha)
+## Contact
+
+- **GitHub:** [@amanjeetkumarjha](https://github.com/amanjeetkumarjha)
+- **Collaboration:** You can reach me through my GitHub profile.
 
 ---
 
