@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Amanjeet%20Jha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20AI%2FML%20Enthusiast&descSize=17&descAlignY=58" alt="Amanjeet Jha profile banner" />
+</p>
+
 # Hi, I'm Amanjeet Jha 👋
 
 🎓 B.Tech Student | Aspiring Data Analyst | AI/ML Enthusiast
