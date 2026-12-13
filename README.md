@@ -48,15 +48,6 @@ I'm building my skills in data analysis and machine learning, with a focus on le
 
 <sub>These badges represent technologies and tools I'm learning or practicing; they don't imply professional-level proficiency.</sub>
 
-## Projects
-
-### AyuNet — Healthcare Dashboard Project
-A web-based healthcare dashboard project focused on patient-facing features and exploring AI-assisted health information workflows.
-
-**Technologies explored:** HTML, CSS, JavaScript, and Python.
-
-> This is an academic/project prototype, not a clinically validated diagnostic system.
-
 ## Current Learning Goals
 - Strengthen Python fundamentals for data analysis.
 - Practice SQL queries and database concepts.
